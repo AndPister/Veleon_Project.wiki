@@ -1,0 +1,1 @@
+Im Zuge der Projektentwicklung wurden einige ROS-Service eingeführt, welche an dieser Stelle erläutert werden.
