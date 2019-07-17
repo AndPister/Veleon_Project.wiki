@@ -1,0 +1,1 @@
+Im Zuge der Kommunikation zwischen dem Raspberry-Pi und der Motorregler, wurde ein ROS-Service implementiert, welcher die Kommunikation mittels eines I^2C-Busses realisiert. 
